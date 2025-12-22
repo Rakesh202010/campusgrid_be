@@ -55,3 +55,4 @@ seedAdminUser()
     process.exit(1);
   });
 
+
